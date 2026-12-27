@@ -98,10 +98,12 @@ Through **C-Hive Technologies**, I help companies ship software that lasts:
 
 ## 📊 GitHub Activity
 
-<div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=YOUR_ACTUAL_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=YOUR_ACTUAL_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
-</div>
+[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_ACTUAL_USERNAME&style=flat-square&color=1F4E79)](https://github.com/YOUR_ACTUAL_USERNAME)
+[![Followers](https://img.shields.io/github/followers/YOUR_ACTUAL_USERNAME?style=flat-square&logo=github&color=0A66C2)](https://github.com/YOUR_ACTUAL_USERNAME)
+[![Stars](https://img.shields.io/github/stars/YOUR_ACTUAL_USERNAME?style=flat-square&logo=github&color=238636)](https://github.com/YOUR_ACTUAL_USERNAME?tab=repositories)
+
+- **[Repositories & Pinned Work](https://github.com/YOUR_ACTUAL_USERNAME?tab=repositories)**
+- **[Contribution Graph](https://github.com/YOUR_ACTUAL_USERNAME)**
 
 ---
 
