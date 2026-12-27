@@ -98,12 +98,12 @@ Through **C-Hive Technologies**, I help companies ship software that lasts:
 
 ## 📊 GitHub Activity
 
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_ACTUAL_USERNAME&style=flat-square&color=1F4E79)](https://github.com/YOUR_ACTUAL_USERNAME)
-[![Followers](https://img.shields.io/github/followers/YOUR_ACTUAL_USERNAME?style=flat-square&logo=github&color=0A66C2)](https://github.com/YOUR_ACTUAL_USERNAME)
-[![Stars](https://img.shields.io/github/stars/YOUR_ACTUAL_USERNAME?style=flat-square&logo=github&color=238636)](https://github.com/YOUR_ACTUAL_USERNAME?tab=repositories)
+[![Profile Views](https://komarev.com/ghpvc/?username=azukalex&style=flat-square&color=1F4E79)](https://github.com/YOUR_ACTUAL_USERNAME)
+[![Followers](https://img.shields.io/github/followers/azukalex?style=flat-square&logo=github&color=0A66C2)](https://github.com/YOUR_ACTUAL_USERNAME)
+[![Stars](https://img.shields.io/github/stars/azukalex?style=flat-square&logo=github&color=238636)](https://github.com/YOUR_ACTUAL_USERNAME?tab=repositories)
 
-- **[Repositories & Pinned Work](https://github.com/YOUR_ACTUAL_USERNAME?tab=repositories)**
-- **[Contribution Graph](https://github.com/YOUR_ACTUAL_USERNAME)**
+- **[Repositories & Pinned Work](https://github.com/azukalex?tab=repositories)**
+- **[Contribution Graph](https://github.com/azukalex)**
 
 ---
 
