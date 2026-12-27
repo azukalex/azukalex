@@ -98,9 +98,9 @@ Through **C-Hive Technologies**, I help companies ship software that lasts:
 
 ## 📊 GitHub Activity
 
-[![Profile Views](https://komarev.com/ghpvc/?username=azukalex&style=flat-square&color=1F4E79)](https://github.com/YOUR_ACTUAL_USERNAME)
-[![Followers](https://img.shields.io/github/followers/azukalex?style=flat-square&logo=github&color=0A66C2)](https://github.com/YOUR_ACTUAL_USERNAME)
-[![Stars](https://img.shields.io/github/stars/azukalex?style=flat-square&logo=github&color=238636)](https://github.com/YOUR_ACTUAL_USERNAME?tab=repositories)
+[![Profile Views](https://komarev.com/ghpvc/?username=azukalex&style=flat-square&color=1F4E79)](https://github.com/azukalex)
+[![Followers](https://img.shields.io/github/followers/azukalex?style=flat-square&logo=github&color=0A66C2)](https://github.com/azukalex)
+[![Stars](https://img.shields.io/github/stars/azukalex?style=flat-square&logo=github&color=238636)](https://github.com/azukalex?tab=repositories)
 
 - **[Repositories & Pinned Work](https://github.com/azukalex?tab=repositories)**
 - **[Contribution Graph](https://github.com/azukalex)**
